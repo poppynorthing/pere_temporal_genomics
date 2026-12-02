@@ -80,7 +80,7 @@ ldepth %>%
 ```
 
 ## Filtering variants
-Based on the above, wee subsequently only kept sites that had a depth greater than 20, a fraction of missing data greater than 0.3, and a minor allele frequency greater than 0.05 using Bcftools v1.19 (Danecek et al. 2021).
+Based on the above, we subsequently only kept sites that had a depth greater than 20, a fraction of missing data less than 0.3, and a minor allele frequency greater than 0.05 using Bcftools v1.19 (Danecek et al. 2021).
 
 ```
 #!bin/bash
